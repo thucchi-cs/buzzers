@@ -11,7 +11,8 @@ export default function Home() {
   useEffect(() => {
     console.log("new connection")
     // Fire connection
-    ws.current = new WebSocket("ws://localhost:8080");
+    // ws.current = new WebSocket("ws://localhost:8080");
+    ws.current = new WebSocket("wss://buzzers-z6cb.onrender.com");
 
     // When receive message
     ws.current.onmessage = (event) => {
